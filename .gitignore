@@ -1,0 +1,23 @@
+# 依赖
+node_modules/
+
+# 构建产物
+dist/
+*.tsbuildinfo
+shinuo-site/vite.config.js
+shinuo-site/vite.config.d.ts
+
+# Claude Code / 工具本地配置（含敏感信息，不提交）
+.claude/
+.impeccable/
+
+# 根目录微信聊天图片（网站资源 shinuo-site/public/images 除外）
+/微信图片_*.jpg
+/微信图片_*.png
+
+# 非代码文件
+*.pptx
+
+# 系统文件
+.DS_Store
+Thumbs.db
